@@ -1,0 +1,14 @@
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+lightgbm
+torch
+shap
+matplotlib
+scipy
+packaging
+joblib  # parallelism for models/classical_baselines.py
+statsmodels  # classical baselines (ARIMA/SARIMA/ETS) in models/classical_baselines.py
+# pytorch-tabnet  # optional, enables the TabNet model in models/train.py
